@@ -1,0 +1,47 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/obj/
+/[Bb]uild/
+/[Ll]ogs/
+/[Uu]serSettings/
+
+# Visual Studio Code
+.vscode/
+
+# Metadados e arquivos específicos do Unity
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.pidb
+*.pdb
+*.dgml
+*.lock
+
+# Outros
+/[Bb]in/
+/[O]bj/
+/[Pp]roject/
+
+# Arquivos de backup
+*.bak
+*.back
+*.backup
+
+# Arquivos de configuração do sistema
+# macOS
+.DS_Store
+Thumbs.db
+
+# Windows
+Thumbs.db
+
+# Linux
+.DS_Store
+
+
+# pasta desconhecida
+.utmp
